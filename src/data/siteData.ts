@@ -146,13 +146,6 @@ export const brandChips: Record<string, BrandChip> = {
 
 export const education = [
   {
-    school: "Georgia Institute of Technology",
-    location: "Atlanta, GA, USA",
-    degree: "Masters of Science in Computer Science",
-    focus: "Computing Systems",
-    date: "Expected Dec 2027",
-  },
-  {
     school: "Webster University",
     location: "Saint Louis, MO, USA",
     degree: "Bachelor of Science in Computer Science",
